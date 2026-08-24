@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | The Crown Consultancy</title>
+    <!-- গুগল ফন্টস লিঙ্ক (Cinzel, Montserrat, এবং Open Sans এর জন্য) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-link-wrapper">
+                <img src="assets/img/mainlogo.jpeg" alt="logo" class="header-main-logo">
+                <h1 class="logofont">THE CROWN <span>CONSULTANCY</span></h1></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="Contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+    <div class="hero-box">
+        <h1>Our<span>Gallery</span></h1>
+        <p>Welcome to our gallery, a comprehensive visual showcase designed to give you an inside look at our robust operational hubs, modern corporate infrastructure, and dynamic consulting ecosystems. Here, we capture the very essence of our day-to-day operations—from our collaborative, state-of-the-art conference rooms to the strategic spaces where our expert teams deliver tailored property management, trademark filings, and corporate legal documentation. This collection stands as a testament to our commitment to absolute efficiency and excellence, highlighting the professional environment where we work side-by-side to bring sustainable growth and success to our happy corporate clients.</p>
+    </div>
+    <main class="main-wrapper">
+        <section class="content-card reveal">
+            <h2>Inside Our Operations</h2>
+            <p style="color: black; margin-bottom:30px;">Discover the synergy behind our work, featuring our professional consultation hubs, dynamic meeting environments, and expert management framework.</p>
+            <h3 class="gallery-heading">Photos</h3>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('assets/img/photo2 (1).jpeg');"></div>
+                <div class="gallery-item" style="background-image: url('assets/img/photo3 (1).jpeg');"></div>
+                <div class="gallery-item" style="background-image: url('assets/img/photo4 (1).jpeg');"></div>
+                <div class="gallery-item" style="background-image: url('assets/img/photo5 (1).jpeg');"></div>
+                <div class="gallery-item" style="background-image: url('assets/img/photo6 (1).jpeg');"></div>
+                <div class="gallery-item" style="background-image: url('assets/img/photo7 (1).jpeg');"></div>
+                </div>
+              <!-- ভিডিও কন্টেইনার - যা নিচের লাইনের পুরো ফাঁকা জায়গা জুড়ে চওড়া হবে -->
+               <h3 class="gallery-heading">Videos</h3>
+<div class="video-container">
+    <div class="video-item">
+    <video src="assets/img/video (1).mp4" autoplay loop muted playsinline></video>
+    </div>
+</div>
+        </section>
+    </main>
+   <footer>
+    <div class="footer-container">
+        <div class="footer-col branding-col">
+            <div class="footer-logo-wrapper">
+                <img src="assets/img/mainlogo.jpeg" alt="Logo" class="footer-main-logo">
+                <h3>THE CROWN <span>CONSULTANCY</span></h3>
+            </div>
+            <p>Engineered to deliver end-to-end strategic solutions across education setups, digital frameworks, property operations, tourism structures, and signature event pipelines. Reliable architectures ready to scale your enterprise efficiently.</p>
+        </div>
+
+        <div class="footer-col contact-col">
+            <h3>CONTACT <span>OPERATIONS</span></h3>
+            <p class="contact-item"><strong>Phone:</strong> +91 9147367703</p>
+            <p class="contact-item"><strong>Email:</strong> thecrownconsultancy7@gmail.com</p>
+            <p class="contact-item"><strong>Office Address:</strong> 6, Dum Dum Road Kolkata - 700030</p>
+        </div>
+
+        <div class="footer-col social-col">
+            <h3>CONNECT <span>WITH US</span></h3>
+            <div class="social-links">
+                  <a href="https://www.youtube.com/@thecrownconsultancy"><i class="fab fa-youtube" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61577730200362"><i class="fab fa-facebook" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://www.instagram.com/tcc536/"><i class="fab fa-instagram" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://wa.me/919147367703"><i class="fab fa-whatsapp" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://x.com/consultanc19555" target="_blank"><i class="fab fa-twitter" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://in.pinterest.com/thecrownconsultancy7/"><i class="fab fa-pinterest" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="assets/js/app.js"></script>
+    <div id="imagePreviewModal" class="preview-modal">
+    <span class="preview-close">&times;</span>
+    <div class="preview-box">
+        <img id="previewTargetImg" src="" alt="Gallery Preview">
+    </div>
+</div>
+<!-- Universal Zoomable Lightbox Modal -->
+<div id="universalLightbox" class="uni-lightbox">
+    <span class="uni-close">&times;</span>
+    <div class="uni-lightbox-wrapper">
+        <img class="uni-lightbox-img" id="uniLightboxImg" src="" alt="Zoomable Content">
+    </div>
+</div>
+</body>
+</html>

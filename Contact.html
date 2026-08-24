@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Crown Consultancy</title>
+    <!-- গুগল ফন্টস লিঙ্ক (Cinzel, Montserrat, এবং Open Sans এর জন্য) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+<header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-link-wrapper">
+                <img src="assets/img/mainlogo.jpeg" alt="logo" class="header-main-logo">
+                <h1 class="logofont">THE CROWN <span>CONSULTANCY</span></h1></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="Contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- Banner/Hero Section -->
+    <div class="hero-box">
+        <h1>Contact<span>Our Office</span></h1>
+    <P>Ready to take the next step? Whether you need academic guidance, digital marketing strategies, or trusted property verification, our dedicated experts are here to provide tailored, data-driven solutions. Reach out to our office today and let us help you achieve your goals with complete transparency and excellence.</p>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="main-wrapper">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: start;">
+            
+            <!-- Column 1: Company About & Info -->
+            <section class="content-card" style="text-align: left; margin-bottom: 0;">
+                <h2>About Our Head Desk</h2>
+                <p>The Crown Consultancy operates as a unified management hub providing verified solutions. Whether you are seeking academic guidance, digital assets, or real estate verifications, our desk ensures complete data transparency.</p>
+                
+                <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 20px 0;">
+                <h4 style="color:rgb(0, 0, 255); margin-bottom: 8px;">Direct Helplines</h4>
+                <p style="font-size: 14px; color:black; margin-bottom: 5px;"> <strong>Phone:</strong> +91 9147367703 </p>
+                <p style="font-size: 14px; color: black; margin-bottom: 5px;"> <strong>Email:</strong> thecrownconsultancy7@gmail.com</p>
+                <p style="font-size: 14px; color: black;"> <strong>Location:</strong> 6, Dum Dum Road Kolkata - 700030</p>
+            </section>
+
+            <!-- Column 2: Client Contact Form -->
+            <section class="content-card" style="margin-bottom: 0;">
+                <h2>Send A Request</h2>
+                <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px;">Fill out this official form to schedule a call with our consultants.</p>
+                
+                <form action="#" method="POST" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="client_name" name="client_name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="client_email" name="client_email" required placeholder="Enter your email address">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="client_phone" name="client_phone" required placeholder="Enter your mobile number">
+                    </div>
+                    <div class="form-group">
+                        <label>Message / Requirements</label>
+                        <textarea id="client_message" name="client_message" required placeholder="How can our team help you?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" style="margin-top: 10px;">Submit Details</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+<footer>
+    <div class="footer-container">
+        <div class="footer-col branding-col">
+            <div class="footer-logo-wrapper">
+                <img src="assets/img/mainlogo.jpeg" alt="Logo" class="footer-main-logo">
+                <h3>THE CROWN <span>CONSULTANCY</span></h3>
+            </div>
+            <p>Engineered to deliver end-to-end strategic solutions across education setups, digital frameworks, property operations, tourism structures, and signature event pipelines. Reliable architectures ready to scale your enterprise efficiently.</p>
+        </div>
+
+        <div class="footer-col contact-col">
+            <h3>CONTACT <span>OPERATIONS</span></h3>
+            <p class="contact-item"><strong>Phone:</strong> +91 9147367703</p>
+            <p class="contact-item"><strong>Email:</strong> thecrownconsultancy7@gmail.com</p>
+            <p class="contact-item"><strong>Office Address:</strong> 6, Dum Dum Road Kolkata - 700030</p>
+        </div>
+
+        <div class="footer-col social-col">
+            <h3>CONNECT <span>WITH US</span></h3>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@thecrownconsultancy"><i class="fab fa-youtube" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61577730200362"><i class="fab fa-facebook" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://www.instagram.com/tcc536/"><i class="fab fa-instagram" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://wa.me/919147367703"><i class="fab fa-whatsapp" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://x.com/consultanc19555" target="_blank"><i class="fab fa-twitter" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a>
+                     <a href="https://in.pinterest.com/thecrownconsultancy7/"><i class="fab fa-pinterest" style="color: rgb(248, 212, 6); font-size: 20px;"></i></a> 
+            </div>
+        </div>
+    </div>
+</footer>
+    <!-- Footer Section -->
+ 
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
